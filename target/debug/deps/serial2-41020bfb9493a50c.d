@@ -1,0 +1,12 @@
+/home/bartek/Projekty/rust_tui/target/debug/deps/serial2-41020bfb9493a50c.d: /home/bartek/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serial2-0.2.40/src/lib.rs /home/bartek/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serial2-0.2.40/src/sys/mod.rs /home/bartek/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serial2-0.2.40/src/sys/unix/mod.rs /home/bartek/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serial2-0.2.40/src/into_settings.rs /home/bartek/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serial2-0.2.40/src/serial_port.rs /home/bartek/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serial2-0.2.40/src/settings.rs /home/bartek/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serial2-0.2.40/src/os.rs /home/bartek/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serial2-0.2.40/src/sys/unix/linux/mod.rs
+
+/home/bartek/Projekty/rust_tui/target/debug/deps/libserial2-41020bfb9493a50c.rmeta: /home/bartek/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serial2-0.2.40/src/lib.rs /home/bartek/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serial2-0.2.40/src/sys/mod.rs /home/bartek/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serial2-0.2.40/src/sys/unix/mod.rs /home/bartek/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serial2-0.2.40/src/into_settings.rs /home/bartek/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serial2-0.2.40/src/serial_port.rs /home/bartek/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serial2-0.2.40/src/settings.rs /home/bartek/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serial2-0.2.40/src/os.rs /home/bartek/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serial2-0.2.40/src/sys/unix/linux/mod.rs
+
+/home/bartek/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serial2-0.2.40/src/lib.rs:
+/home/bartek/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serial2-0.2.40/src/sys/mod.rs:
+/home/bartek/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serial2-0.2.40/src/sys/unix/mod.rs:
+/home/bartek/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serial2-0.2.40/src/into_settings.rs:
+/home/bartek/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serial2-0.2.40/src/serial_port.rs:
+/home/bartek/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serial2-0.2.40/src/settings.rs:
+/home/bartek/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serial2-0.2.40/src/os.rs:
+/home/bartek/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serial2-0.2.40/src/sys/unix/linux/mod.rs:

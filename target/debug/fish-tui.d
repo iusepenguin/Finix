@@ -1,0 +1,1 @@
+/home/bartek/Projekty/rust_tui/target/debug/fish-tui: /home/bartek/Projekty/rust_tui/src/app.rs /home/bartek/Projekty/rust_tui/src/config.rs /home/bartek/Projekty/rust_tui/src/editor.rs /home/bartek/Projekty/rust_tui/src/main.rs /home/bartek/Projekty/rust_tui/src/runner.rs /home/bartek/Projekty/rust_tui/src/ui.rs

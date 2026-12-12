@@ -1,0 +1,38 @@
+[[groups]]
+name = "Nawigacja i pliki"
+expanded = true
+
+  [[groups.items]]
+  name = "Lista plików (szczegóły)"
+  description = "Wyświetla pliki i katalogi w bieżącym katalogu"
+  kind = "alias"
+  mode = "capture"
+  confirm = false
+  code = "ls -la --color=always"
+
+  [[groups.items]]
+  name = "Szybki status git"
+  description = "Zwięzły podgląd stanu repozytorium"
+  kind = "script"
+  mode = "capture"
+  confirm = false
+  code = """
+  git status -sb
+  """
+
+[[groups]]
+name = "System i powłoka"
+expanded = true
+
+  [[groups.items]]
+  name = "Powitanie w fish"
+  description = "Przykładowa funkcja fish uruchamiana w ramach sesji"
+  kind = "function"
+  mode = "capture"
+  confirm = false
+  code = """
+  function greet_tui
+      echo "Witaj w fish-tui!"
+      fish --version
+  end
+  """
