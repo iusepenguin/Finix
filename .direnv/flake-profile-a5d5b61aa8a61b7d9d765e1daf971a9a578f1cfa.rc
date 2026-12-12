@@ -43,7 +43,7 @@ NIX_ENFORCE_NO_NATIVE='1'
 export NIX_ENFORCE_NO_NATIVE
 NIX_HARDENING_ENABLE='bindnow format fortify fortify3 libcxxhardeningfast pic relro stackclashprotection stackprotector strictflexarrays1 strictoverflow zerocallusedregs'
 export NIX_HARDENING_ENABLE
-NIX_LDFLAGS='-rpath /home/bartek/Projekty/rust_tui/outputs/out/lib  -L/nix/store/yyc22pkw4x9mm3dii976naff935669zb-gettext-1.0/lib -L/nix/store/yyc22pkw4x9mm3dii976naff935669zb-gettext-1.0/lib'
+NIX_LDFLAGS='-rpath /home/bartek/Projekty/Finix/outputs/out/lib  -L/nix/store/yyc22pkw4x9mm3dii976naff935669zb-gettext-1.0/lib -L/nix/store/yyc22pkw4x9mm3dii976naff935669zb-gettext-1.0/lib'
 export NIX_LDFLAGS
 NIX_NO_SELF_RPATH='1'
 NIX_STORE='/nix/store'
@@ -140,7 +140,7 @@ name='nix-shell-env'
 export name
 nativeBuildInputs='/nix/store/y7wpaxmy9k12rn4xk6xqccp04qascnga-rustc-wrapper-1.99.1 /nix/store/r5l3waivsxg5blb9dbns0r134iiyrf01-cargo-1.99.1 /nix/store/mvh6gg8gjldpbc4bncdcs1mk54gfbps5-rust-analyzer-2026-12-07 /nix/store/dxpj631b4c9mvjcx9wgq76jkcwsq2hw2-clippy-1.99.1 /nix/store/sx7myls2lmy7wcslm42s8lj56c6d795p-rustfmt-1.99.1 /nix/store/lax3w2cpqfv9lsn6vzkjqf5c9q37qw4i-fish-4.9.3'
 export nativeBuildInputs
-out='/home/bartek/Projekty/rust_tui/outputs/out'
+out='/home/bartek/Projekty/Finix/outputs/out'
 export out
 outputBin='out'
 outputDev='out'
@@ -171,7 +171,7 @@ preConfigurePhases=' updateAutotoolsGnuConfigScriptsPhase'
 declare -a preFixupHooks=('_moveToShare' '_multioutDocs' '_multioutDevs' )
 preferLocalBuild='1'
 export preferLocalBuild
-prefix='/home/bartek/Projekty/rust_tui/outputs/out'
+prefix='/home/bartek/Projekty/Finix/outputs/out'
 declare -a propagatedBuildDepFiles=('propagated-build-build-deps' 'propagated-native-build-inputs' 'propagated-build-target-deps' )
 propagatedBuildInputs=''
 export propagatedBuildInputs

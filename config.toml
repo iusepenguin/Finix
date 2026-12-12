@@ -32,7 +32,7 @@ expanded = true
   confirm = false
   code = """
   function greet_tui
-      echo "Witaj w fish-tui!"
+      echo "Witaj w Finix"
       fish --version
   end
   """

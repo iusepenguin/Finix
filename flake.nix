@@ -1,5 +1,5 @@
 {
-  description = "Natywna aplikacja TUI do grupowania aliasow, skryptow i funkcji fish";
+  description = "fish TUI";
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
@@ -25,7 +25,7 @@
       };
 
       packages.${system}.default = pkgs.rustPlatform.buildRustPackage {
-        pname = "fish-tui";
+        pname = "finix";
         version = "0.1.0";
         src = ./.;
 
@@ -38,22 +38,20 @@
           makeWrapper
         ];
 
-        # Wpinamy fish do PATH binarki przez wrapProgram, aby tryb capture i interactive
-        # zawsze znalazł powłokę fish niezależnie od czystego środowiska systemd/exec.
         buildInputs = with pkgs; [
           fish
         ];
 
         postInstall = ''
-          wrapProgram $out/bin/fish-tui \
+          wrapProgram $out/bin/finix \
             --prefix PATH : ${pkgs.lib.makeBinPath [ pkgs.fish ]}
         '';
 
         meta = with pkgs.lib; {
-          description = "Natywna aplikacja TUI dla powłoki fish oparta na pliku TOML";
+          description = "fish TUI";
           license = licenses.mit;
           platforms = platforms.linux;
-          mainProgram = "fish-tui";
+          mainProgram = "finix";
         };
       };
     };
