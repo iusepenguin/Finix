@@ -14,8 +14,6 @@ CONFIG_SHELL='/nix/store/1cyiaq51190ixf0i9zs3rk4wqrfcxsvl-bash-5.3p20/bin/bash'
 export CONFIG_SHELL
 CXX='g++'
 export CXX
-GETTEXTDATADIRS_FOR_BUILD='/nix/store/yyc22pkw4x9mm3dii976naff935669zb-gettext-1.0/share/gettext'
-export GETTEXTDATADIRS_FOR_BUILD
 HOSTTYPE='x86_64'
 HOST_PATH='/nix/store/g57zg1bh6jvpzvzdpn0x6dlkcdfh55wm-coreutils-9.12/bin:/nix/store/5mfxpbn04hqh7prby4qlrkqz6xg2rs85-findutils-4.11.0/bin:/nix/store/ym81ma4pixl0kjn4msp9691djr7x63py-diffutils-3.12/bin:/nix/store/xk4m40bir79r77dpd4fhn07mqglby6mx-gnused-4.10/bin:/nix/store/3fpypqjc14mk3ijpibayff6kcyw4vaqn-gnugrep-3.12/bin:/nix/store/f0jgqrblv8pzpqgi4ixr4wjm4dz2k9kc-gawk-5.4.1/bin:/nix/store/6xafji89ryqvxiv7p1ld5a5c0hqyyhcn-gnutar-1.35/bin:/nix/store/y9qqhn4h4nbma6dysa0bfg0lqzqa7ap0-gzip-1.15/bin:/nix/store/1kjh8cpqb5kq3mp9pivbwvylkz5rx7h2-bzip2-1.0.8-bin/bin:/nix/store/mplc4ilvbcpfcmg8z01v4jxbcyri7ipv-gnumake-4.4.1/bin:/nix/store/1cyiaq51190ixf0i9zs3rk4wqrfcxsvl-bash-5.3p20/bin:/nix/store/9y0m2c47p9csgb40m7r4jvlykgkm8psi-patch-2.8.1/bin:/nix/store/i9s93672l2rbsbrwv4qn8dxb29vakc0m-xz-5.8.4-bin/bin:/nix/store/y10gkgd3bbwd94891v3786zl476jw466-file-5.48/bin'
 export HOST_PATH
@@ -37,15 +35,17 @@ NIX_CC='/nix/store/ifybrwbk9v444cbc1nw2w40l7dfkxpjd-gcc-wrapper-16.2.0'
 export NIX_CC
 NIX_CC_WRAPPER_TARGET_HOST_x86_64_unknown_linux_gnu='1'
 export NIX_CC_WRAPPER_TARGET_HOST_x86_64_unknown_linux_gnu
-NIX_CFLAGS_COMPILE=' -frandom-seed=fsidxsiknm -isystem /nix/store/yyc22pkw4x9mm3dii976naff935669zb-gettext-1.0/include -isystem /nix/store/yyc22pkw4x9mm3dii976naff935669zb-gettext-1.0/include'
+NIX_CFLAGS_COMPILE=' -frandom-seed=xwvkj9r2s9'
 export NIX_CFLAGS_COMPILE
 NIX_ENFORCE_NO_NATIVE='1'
 export NIX_ENFORCE_NO_NATIVE
 NIX_HARDENING_ENABLE='bindnow format fortify fortify3 libcxxhardeningfast pic relro stackclashprotection stackprotector strictflexarrays1 strictoverflow zerocallusedregs'
 export NIX_HARDENING_ENABLE
-NIX_LDFLAGS='-rpath /home/bartek/Projekty/Finix/outputs/out/lib  -L/nix/store/yyc22pkw4x9mm3dii976naff935669zb-gettext-1.0/lib -L/nix/store/yyc22pkw4x9mm3dii976naff935669zb-gettext-1.0/lib'
+NIX_LDFLAGS='-rpath /home/bartek/Projekty/Finix/outputs/out/lib '
 export NIX_LDFLAGS
 NIX_NO_SELF_RPATH='1'
+NIX_PKG_CONFIG_WRAPPER_TARGET_HOST_x86_64_unknown_linux_gnu='1'
+export NIX_PKG_CONFIG_WRAPPER_TARGET_HOST_x86_64_unknown_linux_gnu
 NIX_STORE='/nix/store'
 export NIX_STORE
 NM='nm'
@@ -58,15 +58,15 @@ OLDPWD=''
 export OLDPWD
 OPTERR='1'
 OSTYPE='linux-gnu'
-PATH='/nix/store/y7wpaxmy9k12rn4xk6xqccp04qascnga-rustc-wrapper-1.99.1/bin:/nix/store/r5l3waivsxg5blb9dbns0r134iiyrf01-cargo-1.99.1/bin:/nix/store/mvh6gg8gjldpbc4bncdcs1mk54gfbps5-rust-analyzer-2026-12-07/bin:/nix/store/dxpj631b4c9mvjcx9wgq76jkcwsq2hw2-clippy-1.99.1/bin:/nix/store/sx7myls2lmy7wcslm42s8lj56c6d795p-rustfmt-1.99.1/bin:/nix/store/lax3w2cpqfv9lsn6vzkjqf5c9q37qw4i-fish-4.9.3/bin:/nix/store/g57zg1bh6jvpzvzdpn0x6dlkcdfh55wm-coreutils-9.12/bin:/nix/store/3fpypqjc14mk3ijpibayff6kcyw4vaqn-gnugrep-3.12/bin:/nix/store/xk4m40bir79r77dpd4fhn07mqglby6mx-gnused-4.10/bin:/nix/store/yyc22pkw4x9mm3dii976naff935669zb-gettext-1.0/bin:/nix/store/x2wp08r224rkxjpv6nqrj6l76v9r099d-man-db-2.13.1/bin:/nix/store/v8rvs8a53pimhkhr4x6k8mqdnr2l171r-patchelf-0.15.2/bin:/nix/store/ifybrwbk9v444cbc1nw2w40l7dfkxpjd-gcc-wrapper-16.2.0/bin:/nix/store/rad3vm43l3zqnyzz9szga2gf0i09f2px-gcc-16.2.0/bin:/nix/store/ddldjyi99ad1ya9c5vjwhahaxpqjdblp-glibc-2.44-57-bin/bin:/nix/store/xp6bgs9fzbdy5xxqp6dfxnpv89rgald7-binutils-wrapper-2.46/bin:/nix/store/1r4l0ml67smnxb4abbym0mhl3m8bfzg6-binutils-2.46/bin:/nix/store/g57zg1bh6jvpzvzdpn0x6dlkcdfh55wm-coreutils-9.12/bin:/nix/store/5mfxpbn04hqh7prby4qlrkqz6xg2rs85-findutils-4.11.0/bin:/nix/store/ym81ma4pixl0kjn4msp9691djr7x63py-diffutils-3.12/bin:/nix/store/xk4m40bir79r77dpd4fhn07mqglby6mx-gnused-4.10/bin:/nix/store/3fpypqjc14mk3ijpibayff6kcyw4vaqn-gnugrep-3.12/bin:/nix/store/f0jgqrblv8pzpqgi4ixr4wjm4dz2k9kc-gawk-5.4.1/bin:/nix/store/6xafji89ryqvxiv7p1ld5a5c0hqyyhcn-gnutar-1.35/bin:/nix/store/y9qqhn4h4nbma6dysa0bfg0lqzqa7ap0-gzip-1.15/bin:/nix/store/1kjh8cpqb5kq3mp9pivbwvylkz5rx7h2-bzip2-1.0.8-bin/bin:/nix/store/mplc4ilvbcpfcmg8z01v4jxbcyri7ipv-gnumake-4.4.1/bin:/nix/store/1cyiaq51190ixf0i9zs3rk4wqrfcxsvl-bash-5.3p20/bin:/nix/store/9y0m2c47p9csgb40m7r4jvlykgkm8psi-patch-2.8.1/bin:/nix/store/i9s93672l2rbsbrwv4qn8dxb29vakc0m-xz-5.8.4-bin/bin:/nix/store/y10gkgd3bbwd94891v3786zl476jw466-file-5.48/bin'
+PATH='/nix/store/y7wpaxmy9k12rn4xk6xqccp04qascnga-rustc-wrapper-1.99.1/bin:/nix/store/r5l3waivsxg5blb9dbns0r134iiyrf01-cargo-1.99.1/bin:/nix/store/mvh6gg8gjldpbc4bncdcs1mk54gfbps5-rust-analyzer-2026-12-07/bin:/nix/store/dxpj631b4c9mvjcx9wgq76jkcwsq2hw2-clippy-1.99.1/bin:/nix/store/sx7myls2lmy7wcslm42s8lj56c6d795p-rustfmt-1.99.1/bin:/nix/store/pwb58krz8i9lh9dhgi3nzp046abawapl-pkg-config-wrapper-0.29.2/bin:/nix/store/v8rvs8a53pimhkhr4x6k8mqdnr2l171r-patchelf-0.15.2/bin:/nix/store/ifybrwbk9v444cbc1nw2w40l7dfkxpjd-gcc-wrapper-16.2.0/bin:/nix/store/rad3vm43l3zqnyzz9szga2gf0i09f2px-gcc-16.2.0/bin:/nix/store/ddldjyi99ad1ya9c5vjwhahaxpqjdblp-glibc-2.44-57-bin/bin:/nix/store/g57zg1bh6jvpzvzdpn0x6dlkcdfh55wm-coreutils-9.12/bin:/nix/store/xp6bgs9fzbdy5xxqp6dfxnpv89rgald7-binutils-wrapper-2.46/bin:/nix/store/1r4l0ml67smnxb4abbym0mhl3m8bfzg6-binutils-2.46/bin:/nix/store/g57zg1bh6jvpzvzdpn0x6dlkcdfh55wm-coreutils-9.12/bin:/nix/store/5mfxpbn04hqh7prby4qlrkqz6xg2rs85-findutils-4.11.0/bin:/nix/store/ym81ma4pixl0kjn4msp9691djr7x63py-diffutils-3.12/bin:/nix/store/xk4m40bir79r77dpd4fhn07mqglby6mx-gnused-4.10/bin:/nix/store/3fpypqjc14mk3ijpibayff6kcyw4vaqn-gnugrep-3.12/bin:/nix/store/f0jgqrblv8pzpqgi4ixr4wjm4dz2k9kc-gawk-5.4.1/bin:/nix/store/6xafji89ryqvxiv7p1ld5a5c0hqyyhcn-gnutar-1.35/bin:/nix/store/y9qqhn4h4nbma6dysa0bfg0lqzqa7ap0-gzip-1.15/bin:/nix/store/1kjh8cpqb5kq3mp9pivbwvylkz5rx7h2-bzip2-1.0.8-bin/bin:/nix/store/mplc4ilvbcpfcmg8z01v4jxbcyri7ipv-gnumake-4.4.1/bin:/nix/store/1cyiaq51190ixf0i9zs3rk4wqrfcxsvl-bash-5.3p20/bin:/nix/store/9y0m2c47p9csgb40m7r4jvlykgkm8psi-patch-2.8.1/bin:/nix/store/i9s93672l2rbsbrwv4qn8dxb29vakc0m-xz-5.8.4-bin/bin:/nix/store/y10gkgd3bbwd94891v3786zl476jw466-file-5.48/bin'
 export PATH
+PKG_CONFIG='pkg-config'
+export PKG_CONFIG
 PS4='+ '
 RANLIB='ranlib'
 export RANLIB
 READELF='readelf'
 export READELF
-RUST_SRC_PATH='/nix/store/cakibp5dgpmnj3fd1xgvnrz77xw2z66r-rust-lib-src'
-export RUST_SRC_PATH
 SHELL='/nix/store/1cyiaq51190ixf0i9zs3rk4wqrfcxsvl-bash-5.3p20/bin/bash'
 export SHELL
 SIZE='size'
@@ -77,7 +77,7 @@ STRINGS='strings'
 export STRINGS
 STRIP='strip'
 export STRIP
-XDG_DATA_DIRS='/nix/store/r5l3waivsxg5blb9dbns0r134iiyrf01-cargo-1.99.1/share:/nix/store/lax3w2cpqfv9lsn6vzkjqf5c9q37qw4i-fish-4.9.3/share:/nix/store/3fpypqjc14mk3ijpibayff6kcyw4vaqn-gnugrep-3.12/share:/nix/store/xk4m40bir79r77dpd4fhn07mqglby6mx-gnused-4.10/share:/nix/store/yyc22pkw4x9mm3dii976naff935669zb-gettext-1.0/share:/nix/store/x2wp08r224rkxjpv6nqrj6l76v9r099d-man-db-2.13.1/share:/nix/store/v8rvs8a53pimhkhr4x6k8mqdnr2l171r-patchelf-0.15.2/share'
+XDG_DATA_DIRS='/nix/store/r5l3waivsxg5blb9dbns0r134iiyrf01-cargo-1.99.1/share:/nix/store/pwb58krz8i9lh9dhgi3nzp046abawapl-pkg-config-wrapper-0.29.2/share:/nix/store/v8rvs8a53pimhkhr4x6k8mqdnr2l171r-patchelf-0.15.2/share'
 export XDG_DATA_DIRS
 __structuredAttrs=''
 export __structuredAttrs
@@ -126,11 +126,11 @@ doInstallCheck=''
 export doInstallCheck
 dontAddDisableDepTrack='1'
 export dontAddDisableDepTrack
-declare -a envBuildBuildHooks=('gettextDataDirsHook' )
-declare -a envBuildHostHooks=('gettextDataDirsHook' )
-declare -a envBuildTargetHooks=('gettextDataDirsHook' )
-declare -a envHostHostHooks=('ccWrapper_addCVars' 'bintoolsWrapper_addLDVars' )
-declare -a envHostTargetHooks=('ccWrapper_addCVars' 'bintoolsWrapper_addLDVars' )
+declare -a envBuildBuildHooks=()
+declare -a envBuildHostHooks=()
+declare -a envBuildTargetHooks=()
+declare -a envHostHostHooks=('pkgConfigWrapper_addPkgConfigPath' 'ccWrapper_addCVars' 'bintoolsWrapper_addLDVars' )
+declare -a envHostTargetHooks=('pkgConfigWrapper_addPkgConfigPath' 'ccWrapper_addCVars' 'bintoolsWrapper_addLDVars' )
 declare -a envTargetTargetHooks=()
 declare -a fixupOutputHooks=('if [ -z "${dontPatchELF-}" ]; then patchELF "$prefix"; fi' 'if [[ -z "${noAuditTmpdir-}" && -e "$prefix" ]]; then auditTmpdir "$prefix"; fi' 'if [ -z "${dontGzipMan-}" ]; then compressManPages "$prefix"; fi' '_moveLib64' '_moveSbin' '_moveSystemdUserUnits' 'patchShebangsAuto' '_pruneLibtoolFiles' '_doStrip' )
 initialPath='/nix/store/g57zg1bh6jvpzvzdpn0x6dlkcdfh55wm-coreutils-9.12 /nix/store/5mfxpbn04hqh7prby4qlrkqz6xg2rs85-findutils-4.11.0 /nix/store/ym81ma4pixl0kjn4msp9691djr7x63py-diffutils-3.12 /nix/store/xk4m40bir79r77dpd4fhn07mqglby6mx-gnused-4.10 /nix/store/3fpypqjc14mk3ijpibayff6kcyw4vaqn-gnugrep-3.12 /nix/store/f0jgqrblv8pzpqgi4ixr4wjm4dz2k9kc-gawk-5.4.1 /nix/store/6xafji89ryqvxiv7p1ld5a5c0hqyyhcn-gnutar-1.35 /nix/store/y9qqhn4h4nbma6dysa0bfg0lqzqa7ap0-gzip-1.15 /nix/store/1kjh8cpqb5kq3mp9pivbwvylkz5rx7h2-bzip2-1.0.8-bin /nix/store/mplc4ilvbcpfcmg8z01v4jxbcyri7ipv-gnumake-4.4.1 /nix/store/1cyiaq51190ixf0i9zs3rk4wqrfcxsvl-bash-5.3p20 /nix/store/9y0m2c47p9csgb40m7r4jvlykgkm8psi-patch-2.8.1 /nix/store/i9s93672l2rbsbrwv4qn8dxb29vakc0m-xz-5.8.4-bin /nix/store/y10gkgd3bbwd94891v3786zl476jw466-file-5.48'
@@ -138,7 +138,7 @@ mesonFlags=''
 export mesonFlags
 name='nix-shell-env'
 export name
-nativeBuildInputs='/nix/store/y7wpaxmy9k12rn4xk6xqccp04qascnga-rustc-wrapper-1.99.1 /nix/store/r5l3waivsxg5blb9dbns0r134iiyrf01-cargo-1.99.1 /nix/store/mvh6gg8gjldpbc4bncdcs1mk54gfbps5-rust-analyzer-2026-12-07 /nix/store/dxpj631b4c9mvjcx9wgq76jkcwsq2hw2-clippy-1.99.1 /nix/store/sx7myls2lmy7wcslm42s8lj56c6d795p-rustfmt-1.99.1 /nix/store/lax3w2cpqfv9lsn6vzkjqf5c9q37qw4i-fish-4.9.3'
+nativeBuildInputs='/nix/store/y7wpaxmy9k12rn4xk6xqccp04qascnga-rustc-wrapper-1.99.1 /nix/store/r5l3waivsxg5blb9dbns0r134iiyrf01-cargo-1.99.1 /nix/store/mvh6gg8gjldpbc4bncdcs1mk54gfbps5-rust-analyzer-2026-12-07 /nix/store/dxpj631b4c9mvjcx9wgq76jkcwsq2hw2-clippy-1.99.1 /nix/store/sx7myls2lmy7wcslm42s8lj56c6d795p-rustfmt-1.99.1 /nix/store/pwb58krz8i9lh9dhgi3nzp046abawapl-pkg-config-wrapper-0.29.2'
 export nativeBuildInputs
 out='/home/bartek/Projekty/Finix/outputs/out'
 export out
@@ -159,7 +159,7 @@ phases='buildPhase'
 export phases
 pkg='/nix/store/ifybrwbk9v444cbc1nw2w40l7dfkxpjd-gcc-wrapper-16.2.0'
 declare -a pkgsBuildBuild=()
-declare -a pkgsBuildHost=('/nix/store/y7wpaxmy9k12rn4xk6xqccp04qascnga-rustc-wrapper-1.99.1' '/nix/store/r5l3waivsxg5blb9dbns0r134iiyrf01-cargo-1.99.1' '/nix/store/mvh6gg8gjldpbc4bncdcs1mk54gfbps5-rust-analyzer-2026-12-07' '/nix/store/dxpj631b4c9mvjcx9wgq76jkcwsq2hw2-clippy-1.99.1' '/nix/store/sx7myls2lmy7wcslm42s8lj56c6d795p-rustfmt-1.99.1' '/nix/store/lax3w2cpqfv9lsn6vzkjqf5c9q37qw4i-fish-4.9.3' '/nix/store/g57zg1bh6jvpzvzdpn0x6dlkcdfh55wm-coreutils-9.12' '/nix/store/3fpypqjc14mk3ijpibayff6kcyw4vaqn-gnugrep-3.12' '/nix/store/xk4m40bir79r77dpd4fhn07mqglby6mx-gnused-4.10' '/nix/store/yyc22pkw4x9mm3dii976naff935669zb-gettext-1.0' '/nix/store/x2wp08r224rkxjpv6nqrj6l76v9r099d-man-db-2.13.1' '/nix/store/v8rvs8a53pimhkhr4x6k8mqdnr2l171r-patchelf-0.15.2' '/nix/store/kkzsczf0024wkqp1xvn0ma4bcqqacvsg-update-autotools-gnu-config-scripts-hook' '/nix/store/0y5xmdb7qfvimjwbq7ibg1xdgkgjwqng-no-broken-symlinks.sh' '/nix/store/cv1d7p48379km6a85h4zp6kr86brh32q-audit-tmpdir.sh' '/nix/store/85clx3b0xkdf58jn161iy80y5223ilbi-compress-man-pages.sh' '/nix/store/p3l1a5y7nllfyrjn2krlwgcc3z0cd3fq-make-symlinks-relative.sh' '/nix/store/5yzw0vhkyszf2d179m0qfkgxmp5wjjx4-move-docs.sh' '/nix/store/fyaryjvghbkpfnsyw97hb3lyb37s1pd6-move-lib64.sh' '/nix/store/kd4xwxjpjxi71jkm6ka0np72if9rm3y0-move-sbin.sh' '/nix/store/pag6l61paj1dc9sv15l7bm5c17xn5kyk-move-systemd-user-units.sh' '/nix/store/yzh0fbrlmkv6m2y6km6zn6mwnwdv51xf-multiple-outputs.sh' '/nix/store/x8c40nfigps493a07sdr2pm5s9j1cdc0-patch-shebangs.sh' '/nix/store/cickvswrvann041nqxb0rxilc46svw1n-prune-libtool-files.sh' '/nix/store/xyff06pkhki3qy1ls77w10s0v79c9il0-reproducible-builds.sh' '/nix/store/z7k98578dfzi6l3hsvbivzm7hfqlk0zc-set-source-date-epoch-to-latest.sh' '/nix/store/89igyzp72y4ky0qyj4x5r52z84w203ki-strip.sh' '/nix/store/ifybrwbk9v444cbc1nw2w40l7dfkxpjd-gcc-wrapper-16.2.0' '/nix/store/xp6bgs9fzbdy5xxqp6dfxnpv89rgald7-binutils-wrapper-2.46' )
+declare -a pkgsBuildHost=('/nix/store/y7wpaxmy9k12rn4xk6xqccp04qascnga-rustc-wrapper-1.99.1' '/nix/store/r5l3waivsxg5blb9dbns0r134iiyrf01-cargo-1.99.1' '/nix/store/mvh6gg8gjldpbc4bncdcs1mk54gfbps5-rust-analyzer-2026-12-07' '/nix/store/dxpj631b4c9mvjcx9wgq76jkcwsq2hw2-clippy-1.99.1' '/nix/store/sx7myls2lmy7wcslm42s8lj56c6d795p-rustfmt-1.99.1' '/nix/store/pwb58krz8i9lh9dhgi3nzp046abawapl-pkg-config-wrapper-0.29.2' '/nix/store/v8rvs8a53pimhkhr4x6k8mqdnr2l171r-patchelf-0.15.2' '/nix/store/kkzsczf0024wkqp1xvn0ma4bcqqacvsg-update-autotools-gnu-config-scripts-hook' '/nix/store/0y5xmdb7qfvimjwbq7ibg1xdgkgjwqng-no-broken-symlinks.sh' '/nix/store/cv1d7p48379km6a85h4zp6kr86brh32q-audit-tmpdir.sh' '/nix/store/85clx3b0xkdf58jn161iy80y5223ilbi-compress-man-pages.sh' '/nix/store/p3l1a5y7nllfyrjn2krlwgcc3z0cd3fq-make-symlinks-relative.sh' '/nix/store/5yzw0vhkyszf2d179m0qfkgxmp5wjjx4-move-docs.sh' '/nix/store/fyaryjvghbkpfnsyw97hb3lyb37s1pd6-move-lib64.sh' '/nix/store/kd4xwxjpjxi71jkm6ka0np72if9rm3y0-move-sbin.sh' '/nix/store/pag6l61paj1dc9sv15l7bm5c17xn5kyk-move-systemd-user-units.sh' '/nix/store/yzh0fbrlmkv6m2y6km6zn6mwnwdv51xf-multiple-outputs.sh' '/nix/store/x8c40nfigps493a07sdr2pm5s9j1cdc0-patch-shebangs.sh' '/nix/store/cickvswrvann041nqxb0rxilc46svw1n-prune-libtool-files.sh' '/nix/store/xyff06pkhki3qy1ls77w10s0v79c9il0-reproducible-builds.sh' '/nix/store/z7k98578dfzi6l3hsvbivzm7hfqlk0zc-set-source-date-epoch-to-latest.sh' '/nix/store/89igyzp72y4ky0qyj4x5r52z84w203ki-strip.sh' '/nix/store/ifybrwbk9v444cbc1nw2w40l7dfkxpjd-gcc-wrapper-16.2.0' '/nix/store/xp6bgs9fzbdy5xxqp6dfxnpv89rgald7-binutils-wrapper-2.46' )
 declare -a pkgsBuildTarget=()
 declare -a pkgsHostHost=()
 declare -a pkgsHostTarget=()
@@ -179,7 +179,6 @@ declare -a propagatedHostDepFiles=('propagated-host-host-deps' 'propagated-build
 propagatedNativeBuildInputs=''
 export propagatedNativeBuildInputs
 declare -a propagatedTargetDepFiles=('propagated-target-target-deps' )
-role_post='_FOR_BUILD'
 shell='/nix/store/1cyiaq51190ixf0i9zs3rk4wqrfcxsvl-bash-5.3p20/bin/bash'
 export shell
 shellHook=''
@@ -1281,14 +1280,6 @@ getTargetRoleWrapper ()
         ;;
     esac
 }
-gettextDataDirsHook ()
-{
- 
-    getHostRoleEnvHook;
-    if [ -d "$1/share/gettext" ]; then
-        addToSearchPath "GETTEXTDATADIRS${role_post}" "$1/share/gettext";
-    fi
-}
 installCheckPhase ()
 {
  
@@ -1709,6 +1700,14 @@ patchShebangsAuto ()
             patchShebangs --host "$prefix";
         fi;
     fi
+}
+pkgConfigWrapper_addPkgConfigPath ()
+{
+ 
+    local role_post;
+    getHostRoleEnvHook;
+    addToSearchPath "PKG_CONFIG_PATH${role_post}" "$1/lib/pkgconfig";
+    addToSearchPath "PKG_CONFIG_PATH${role_post}" "$1/share/pkgconfig"
 }
 prependToVar ()
 {
